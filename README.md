@@ -1,16 +1,84 @@
-# React + Vite
+# Freshmenta 🍎🥬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Freshmenta is a modern organic fruits and farm-products e-commerce platform that connects customers directly with farmers. The platform enables users to browse organic products, manage carts and wishlists, place orders, and allows farmers to upload and manage their products through a dedicated dashboard.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+👉 https://freshmenta-1b546.web.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 🚀 Features
 
-## Expanding the ESLint configuration
+## Customer Features
+- User Authentication
+- Browse Organic Products
+- Product Search & Categories
+- Product Details Page
+- Shopping Cart
+- Wishlist Management
+- Billing & Order Summary
+- Orders Tracking
+- Responsive UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Farmer Features
+- Farmer Dashboard
+- Upload Products
+- Product Management Table
+- Brand Registration
+- Verification Uploads
+- Product Proof Submission
+
+## Additional Features
+- Firebase Authentication
+- Cloud Firestore Integration
+- Firebase Storage Support
+- Protected Routes
+- Context API State Management
+- Reusable Component Architecture
+- Responsive Design using Tailwind CSS
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript (ES6+)
+
+## Backend & Services
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+- Firebase Hosting
+
+---
+
+# 📂 Project Structure
+
+```bash
+freshmenta/
+│
+├── public/
+├── src/
+│   ├── api/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── firebase/
+│   ├── hooks/
+│   ├── layouts/
+│   ├── pages/
+│   ├── routes/
+│   ├── styles/
+│   ├── utils/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── .env
+├── package.json
+├── vite.config.js
+└── README.md
