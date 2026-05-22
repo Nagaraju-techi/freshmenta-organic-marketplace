@@ -1,0 +1,108 @@
+freshmenta/
+│
+├── public/
+│   ├── logo.png
+│   ├── hero-banner.jpg
+│   └── favicon.ico
+│
+├── src/
+│
+│   ├── api/
+│   │   ├── productsApi.js
+│   │   ├── categoriesApi.js
+│   │   └── dummyProducts.js
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── animations/
+│   │
+│   ├── components/
+│   │
+│   │   ├── common/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Loader.jsx
+│   │   │   ├── SearchBar.jsx
+│   │   │   ├── CategoryCard.jsx
+│   │   │   ├── ProductCard.jsx
+│   │   │   └── ProtectedRoute.jsx
+│   │   │
+│   │   ├── customer/
+│   │   │   ├── CartItem.jsx
+│   │   │   ├── WishlistItem.jsx
+│   │   │   ├── BillingSummary.jsx
+│   │   │   ├── OrderCard.jsx
+│   │   │   └── ComplaintModal.jsx
+│   │   │
+│   │   └── farmer/
+│   │       ├── UploadProductForm.jsx
+│   │       ├── FarmerSidebar.jsx
+│   │       ├── ProductTable.jsx
+│   │       ├── BrandRegistrationForm.jsx
+│   │       ├── VerificationCard.jsx
+│   │       └── UploadProofForm.jsx
+│   │
+│   ├── context/
+│   │   ├── AuthContext.jsx
+│   │   ├── CartContext.jsx
+│   │   ├── WishlistContext.jsx
+│   │   └── ProductContext.jsx
+│   │
+│   ├── firebase/
+│   │   ├── firebaseConfig.js
+│   │   ├── authService.js
+│   │   ├── firestoreService.js
+│   │   └── storageService.js
+│   │
+│   ├── hooks/
+│   │   ├── useAuth.js
+│   │   ├── useCart.js
+│   │   ├── useWishlist.js
+│   │   └── useProducts.js
+│   │
+│   ├── layouts/
+│   │   ├── MainLayout.jsx
+│   │   └── FarmerLayout.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Products.jsx
+│   │   ├── ProductDetails.jsx
+│   │   ├── Cart.jsx
+│   │   ├── Wishlist.jsx
+│   │   ├── Billing.jsx
+│   │   ├── Orders.jsx
+│   │   ├── FarmerDesk.jsx
+│   │   ├── UploadProduct.jsx
+│   │   ├── BrandRegistration.jsx
+│   │   ├── Profile.jsx
+│   │   └── NotFound.jsx
+│   │
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   │
+│   ├── styles/
+│   │   ├── globals.css
+│   │   └── animations.css
+│   │
+│   ├── utils/
+│   │   ├── constants.js
+│   │   ├── helpers.js
+│   │   ├── currencyFormatter.js
+│   │   ├── validation.js
+│   │   └── localStorage.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── .env
+├── .gitignore
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
+└── README.md
